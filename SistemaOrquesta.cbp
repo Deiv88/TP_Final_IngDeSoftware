@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="SistemaOrquesta" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/SistemaOrquesta" prefix_auto="1" extension_auto="1" />
+				<Option working_dir="." />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/SistemaOrquesta" prefix_auto="1" extension_auto="1" />
+				<Option working_dir="." />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add option="-Wextra" />
+			<Add option="-std=c++17" />
+			<Add option="-fexceptions" />
+			<Add directory="include" />
+		</Compiler>
+		<Linker>
+			<Add option="-static" />
+		</Linker>
+		<Unit filename="include/Director.h" />
+		<Unit filename="include/Excepciones.h" />
+		<Unit filename="include/FechaHora.h" />
+		<Unit filename="include/GestorArchivos.h" />
+		<Unit filename="include/InputHelper.h" />
+		<Unit filename="include/Lista.h" />
+		<Unit filename="include/Musico.h" />
+		<Unit filename="include/SistemaOrquesta.h" />
+		<Unit filename="include/TurnoAudicion.h" />
+		<Unit filename="main.cpp">
+			<Option compilerVar="CPP" />
+		</Unit>
+		<Unit filename="src/Director.cpp" />
+		<Unit filename="src/FechaHora.cpp" />
+		<Unit filename="src/InputHelper.cpp" />
+		<Unit filename="src/Musico.cpp" />
+		<Unit filename="src/SistemaOrquesta.cpp" />
+		<Unit filename="src/TurnoAudicion.cpp" />
+		<Extensions>
+			<lib_finder disable_auto="1" />
+		</Extensions>
+	</Project>
+</CodeBlocks_project_file>

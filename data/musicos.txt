@@ -1,0 +1,7 @@
+1;Lucas Perez;Violin;Avanzado;1
+2;Sofia Gomez;Triangulo;alto;1
+3;Mateo Diaz;Flauta Traversa;Inicial;1
+4;Valentina Ruiz;Piano;Avanzado;1
+5;Tomas Silva;Trompeta;Intermedio;0
+6;Jonathan Tullo;Guitarra;Inicial;1
+7;Adrian Bip;Bateria;oqeibnqognq;1

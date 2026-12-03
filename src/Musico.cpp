@@ -1,4 +1,5 @@
 #include "../include/Musico.h"
+#include "../include/InputHelper.h"
 #include <sstream>
 
 Musico::Musico() : id(0), nombre(""), instrumento(""), nivel(""), activo(true) {}
@@ -41,9 +42,18 @@ Musico Musico::fromLineaArchivo(const std::string& linea) {
 }
 
 std::ostream& operator<<(std::ostream& os, const Musico& m) {
-    os << "[ID: " << m.id << "] " << m.nombre 
-       << " | Instrumento: " << m.instrumento 
-       << " | Nivel: " << m.nivel 
-       << " | Estado: " << (m.activo ? "Activo" : "Baja Logica");
+    Lista<std::string> etiquetas;
+    etiquetas.agregar("Nombre");
+    etiquetas.agregar("Instrumento");
+    etiquetas.agregar("Nivel");
+    etiquetas.agregar("Estado");
+
+    Lista<std::string> valores;
+    valores.agregar(m.nombre);
+    valores.agregar(m.instrumento);
+    valores.agregar(m.nivel);
+    valores.agregar(m.activo ? "Activo" : "Baja Logica");
+
+    InputHelper::imprimirFicha(os, "MUSICO - ID #" + std::to_string(m.id), etiquetas, valores);
     return os;
 }

@@ -9,6 +9,10 @@
 *.pdb
 *.ilk
 
-# VS Code / IDEs
+# VS Code / IDEs / Code::Blocks
 .vscode/
 .idea/
+bin/
+obj/
+*.depend
+*.layout

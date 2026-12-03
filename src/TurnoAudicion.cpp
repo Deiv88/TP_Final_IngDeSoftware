@@ -1,4 +1,5 @@
 #include "../include/TurnoAudicion.h"
+#include "../include/InputHelper.h"
 #include <sstream>
 
 TurnoAudicion::TurnoAudicion()
@@ -81,11 +82,20 @@ TurnoAudicion TurnoAudicion::fromLineaArchivo(const std::string& linea) {
 }
 
 std::ostream& operator<<(std::ostream& os, const TurnoAudicion& t) {
-    os << "[Turno #" << t.id << "] "
-       << "Musico ID: " << t.idMusico 
-       << " | Director ID: " << t.idDirector
-       << " | Fecha/Hora: " << t.fechaHora
-       << " | Sala: " << t.salaVirtual
-       << " | Estado: " << t.estado;
+    Lista<std::string> etiquetas;
+    etiquetas.agregar("Musico ID");
+    etiquetas.agregar("Director ID");
+    etiquetas.agregar("Fecha y Hora");
+    etiquetas.agregar("Sala Virtual");
+    etiquetas.agregar("Estado");
+
+    Lista<std::string> valores;
+    valores.agregar(std::to_string(t.idMusico));
+    valores.agregar(std::to_string(t.idDirector));
+    valores.agregar(t.fechaHora.toString());
+    valores.agregar(t.salaVirtual);
+    valores.agregar(t.estado);
+
+    InputHelper::imprimirFicha(os, "TURNO DE AUDICION - ID #" + std::to_string(t.id), etiquetas, valores);
     return os;
 }
